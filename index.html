@@ -476,7 +476,7 @@
 <header>
   <div class="header-title">
     <h1>⚰ Grave<span>Register</span></h1>
-    <span class="header-sub">Radcliffe on Trent, Nottinghamshire</span>
+    <span class="header-sub">Kirby Misperton, North Yorkshire</span>
   </div>
   <div class="header-actions">
     <span class="mode-badge viewing" id="modeBadge">Viewing Mode</span>
@@ -579,10 +579,9 @@
           Quick-jump to a Radcliffe on Trent graveyard, or search any location.
         </p>
         <div class="form-group">
-          <label>Radcliffe on Trent — Quick Jump</label>
+          <label>St Laurence, Kirby Misperton — Quick Jump</label>
           <div style="display:flex; gap:6px; margin-bottom:6px;">
-            <button class="btn btn-gold" style="flex:1;font-size:0.82rem;" onclick="jumpTo(52.94592,-1.04097,19,'Radcliffe on Trent Cemetery','Vicarage Lane, Radcliffe on Trent, Nottinghamshire NG12 2FD. Established 1869 (1 acre); extended 1907 by 2 acres. Administered by the Parish Council. Contains 19 war graves.')">⚰ Vicarage Lane Cemetery</button>
-            <button class="btn btn-outline" style="flex:1;font-size:0.82rem;" onclick="jumpTo(52.94735,-1.03868,20,'St Mary\'s Churchyard, Radcliffe on Trent','Parish church of Saint Mary, Radcliffe on Trent, Nottinghamshire. Church dates from the 13th century. War Memorial unveiled April 1921 by Col Charles Birkin; 61 names recorded.')">✝ St Mary's Churchyard</button>
+            <button class="btn btn-gold" style="flex:1;font-size:0.82rem;" onclick="jumpTo(54.20570,-0.80684,19,'St Laurence\'s Churchyard, Kirby Misperton','Parish church of St Laurence, Kirby Misperton, North Yorkshire. Church has stood on this site since the 9th century; Grade II* listed. Diocese of York.')">✝ St Laurence's Churchyard</button>
           </div>
         </div>
         <div class="form-group">
@@ -619,11 +618,11 @@
 // ── State ──────────────────────────────────────────────────────────────────
 let records = JSON.parse(localStorage.getItem('gr_records') || '[]');
 const DEFAULTS = {
-  name: 'Radcliffe on Trent Cemetery',
-  notes: 'Vicarage Lane, Radcliffe on Trent, Nottinghamshire. Established 1869 (1 acre); extended 1907 (2 acres). Administered by Parish Council.',
+  name: "St Laurence's Churchyard, Kirby Misperton",
+  notes: "Parish church of St Laurence, Kirby Misperton, North Yorkshire. Church has stood on this site since the 9th century; Grade II* listed. Part of the Benefice of Kirby Misperton with Normanby and Salton, Diocese of York.",
   zoom: 19,
-  lat: 52.94592,
-  lng: -1.04097
+  lat: 54.20570,
+  lng: -0.80684
 };
 let settings = JSON.parse(localStorage.getItem('gr_settings') || JSON.stringify(DEFAULTS));
 let markers = {};
